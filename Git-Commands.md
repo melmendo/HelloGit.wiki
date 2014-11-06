@@ -1,0 +1,52 @@
+###PULL/FETCH
+**fetch + merge fast forwards to latest**<br>
+`git pull --ff-only PRODUCTION master`<br>
+**fetch then merge**<br>
+`git fetch PRODUCTION/master`<br>
+`git merge PRODUCTION/master`
+
+###PUSH
+**push all branches to remote repo**<br>
+`git push -f`<br>
+**push specific branch**<br>
+`git push -u ME <branch_name>`
+
+###DIFF
+`git diff --stat PRODUCTION/master`<br>
+`git log --oneline --graph`<br>
+**highlight trailing whitespace and such errors**<br>
+`git diff --check <REPOSITORY/BRANCH>` <br>
+**view diff's minus change**<br>
+`git diff --stat -C <SHA>` 
+
+###STASH
+**Stash new working set w/name**<br>
+`git stash save "guacamole sauce WIP"` <br>
+**show all stashes**<br>
+`git stash list` <br>
+**restore a stash**<br>
+`git stash apply stash@{0}` 
+
+###LOG
+`git l`
+
+#CONFIG
+`config --global core.editor`
+
+###SQUASH
+`git rebase -i <after-this-commit>`<br>
+**the carrot represents your current bases parent**<br>
+`git rebase -i <SHA>^` 
+
+###GIT TRACKING
+**remove tracking on previously tracked file** 
+[SO Article](http://stackoverflow.com/questions/1274057/making-git-forget-about-a-file-that-was-tracked-but-is-now-in-gitignore)<br>
+`git update-index --assume-unchanged <file>`<br> 
+**add tracking on previously tracked file`**<br> 
+`git update-index --no-assume-unchanged <file>`  
+
+###DANGER
+**Rewrite history**
+[SO Article](http://stackoverflow.com/questions/4372435/how-can-i-rollback-a-github-repository-to-a-specific-commit)
+
+`git reset --hard <old-commit-id>`
