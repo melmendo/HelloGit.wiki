@@ -30,9 +30,6 @@
 ###LOG
 `git l`
 
-#CONFIG
-`config --global core.editor`
-
 ###SQUASH
 `git rebase -i <after-this-commit>`<br>
 **the carrot represents your current bases parent**<br>
