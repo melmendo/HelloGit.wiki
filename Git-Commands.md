@@ -42,6 +42,9 @@
 **add tracking on previously tracked file`**<br> 
 `git update-index --no-assume-unchanged <file>`  
 
+###GREP
+`git grep -i 'keyword'`<br>
+
 ###DANGER
 **Rewrite history**
 [SO Article](http://stackoverflow.com/questions/4372435/how-can-i-rollback-a-github-repository-to-a-specific-commit)
