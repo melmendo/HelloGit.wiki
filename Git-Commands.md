@@ -2,7 +2,7 @@
 **fetch + merge fast forwards to latest**<br>
 `git pull --ff-only PRODUCTION master`<br>
 **fetch then merge**<br>
-`git fetch PRODUCTION/master`<br>
+`git fetch PRODUCTION master`<br>
 `git merge PRODUCTION/master`
 
 ###PUSH
