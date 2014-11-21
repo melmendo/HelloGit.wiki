@@ -19,6 +19,11 @@
 **view diff's minus change**<br>
 `git diff --stat -C <SHA>` 
 
+
+###REMOVE FILES
+**Remove files all unstaged files from branch **<br>
+`git checkout -- .`
+
 ###STASH
 **Stash new working set w/name**<br>
 `git stash save "guacamole sauce WIP"` <br>
