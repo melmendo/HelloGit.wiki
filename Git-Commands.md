@@ -23,6 +23,8 @@
 ###REMOVE FILES
 **Remove files all unstaged files from branch **<br>
 `git checkout -- .`
+'git reset --hard`
+`git clean -fd`
 
 ###STASH
 **Stash new working set w/name**<br>
