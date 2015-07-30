@@ -11,6 +11,9 @@
 **push specific branch**<br>
 `git push -u ME <branch_name>`
 
+###REBASE
+`git rebase master`
+
 ###DIFF
 `git diff --stat PRODUCTION/master`<br>
 `git log --oneline --graph`<br>
