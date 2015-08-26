@@ -9,7 +9,9 @@
 **push all branches to remote repo**<br>
 `git push -f`<br>
 **push specific branch**<br>
-`git push -u ME <branch_name>`
+`git push -u ME <branch_name>`<br>
+**push specific branch to heroku**<br>
+`git push heroku yourbranch:master`
 
 ###REBASE
 `git rebase master`
