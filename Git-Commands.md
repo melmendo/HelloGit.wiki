@@ -44,7 +44,7 @@
 
 ###SQUASH
 `git rebase -i <after-this-commit>`<br>
-**the carrot represents your current bases parent**<br>
+**the carrot represents your current branches parent**<br>
 `git rebase -i <SHA>^` 
 
 ###GIT TRACKING
@@ -55,7 +55,7 @@
 `git update-index --no-assume-unchanged <file>`  
 
 ###GREP
-`git grep -i 'keyword'`<br>
+`git grep -iF 'keyword'`<br>
 
 ###DANGER
 **Rewrite history**
