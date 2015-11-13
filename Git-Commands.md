@@ -57,8 +57,11 @@
 ###GREP
 `git grep -iF 'keyword'`<br>
 
-###DANGER
+###RESET
 **Rewrite history**
 [SO Article](http://stackoverflow.com/questions/4372435/how-can-i-rollback-a-github-repository-to-a-specific-commit)
 
 `git reset --hard <old-commit-id>`
+
+###GENERATE HASH
+`openssl dgst -sha256 path/to/file`
