@@ -48,10 +48,10 @@
 `git rebase -i <SHA>^` 
 
 ###GIT TRACKING
-**remove tracking on previously tracked file** 
+**remove tracking** 
 [SO Article](http://stackoverflow.com/questions/1274057/making-git-forget-about-a-file-that-was-tracked-but-is-now-in-gitignore)<br>
 `git update-index --assume-unchanged <file>`<br> 
-**add tracking on previously tracked file`**<br> 
+**add tracking`**<br> 
 `git update-index --no-assume-unchanged <file>`  
 
 ###GREP
