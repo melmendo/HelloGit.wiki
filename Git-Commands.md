@@ -15,6 +15,7 @@
 
 ###REBASE
 `git rebase master`
+`--reset-author` to reset the commit time
 
 ###DIFF
 `git diff --stat PRODUCTION/master`<br>
