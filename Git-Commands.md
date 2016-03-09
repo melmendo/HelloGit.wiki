@@ -23,7 +23,9 @@
 **highlight trailing whitespace and such errors**<br>
 `git diff --check <REPOSITORY/BRANCH>` <br>
 **view diff's minus change**<br>
-`git diff --stat -C <SHA>` 
+`git diff --stat -C <SHA>` <br>
+** highlights exact changes down to the character
+`git diff --word-diff=color`
 
 
 ###REMOVE FILES
