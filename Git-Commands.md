@@ -14,8 +14,9 @@
 `git push heroku yourbranch:master`
 
 ###REBASE
-`git rebase master`
-`--reset-author` to reset the commit time
+`git rebase master`<br>
+ It is important to update the time-stamp after rebasing<br>
+`git commit --amend --reset-author`
 
 ###DIFF
 `git diff --stat PRODUCTION/master`<br>
