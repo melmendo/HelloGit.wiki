@@ -1,15 +1,15 @@
 ###PULL/FETCH
 **fetch + merge fast forwards to latest**<br>
-`git pull --ff-only PRODUCTION master`<br>
+`git pull --ff-only upstream master`<br>
 **fetch then merge**<br>
-`git fetch PRODUCTION master`<br>
-`git merge PRODUCTION/master`
+`git fetch upstream master`<br>
+`git merge upstream/master`
 
 ###PUSH
 **push all branches to remote repo**<br>
 `git push -f`<br>
 **push specific branch**<br>
-`git push -u ME <branch_name>`<br>
+`git push -u origin <branch_name>`<br>
 **push specific branch to heroku**<br>
 `git push heroku yourbranch:master`
 
@@ -19,7 +19,7 @@
 `git commit --amend --reset-author`
 
 ###DIFF
-`git diff --stat PRODUCTION/master`<br>
+`git diff --stat upstream/master`<br>
 `git log --oneline --graph`<br>
 **highlight trailing whitespace and such errors**<br>
 `git diff --check <REPOSITORY/BRANCH>` <br>
