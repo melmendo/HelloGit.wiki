@@ -70,3 +70,7 @@
 
 ###GENERATE HASH
 `openssl dgst -sha256 path/to/file`
+
+###Heroku
+Push a feature branch `git push heroku-staging feature-branch:master`
+Rake `heroku-staging run rake db:seed`
