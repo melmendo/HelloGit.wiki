@@ -27,6 +27,7 @@
 `git diff --stat -C <SHA>` <br>
 **highlights exact changes down to the character**<br>
 `git diff --word-diff=color`
+
 ** show differences since a certain commit **<br>
 `git rev-list <SHA>..HEAD --no-merges --pretty=oneline --abbrev-commit`
 
