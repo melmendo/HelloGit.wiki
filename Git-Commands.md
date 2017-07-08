@@ -28,8 +28,11 @@
 **highlights exact changes down to the character**<br>
 `git diff --word-diff=color`
 
-** show differences since a certain commit **<br>
+**show differences since a certain commit**<br>
 `git rev-list <SHA>..HEAD --no-merges --pretty=oneline --abbrev-commit`
+
+**show differences since a date**<br>
+git log --since="2017-06-12" --pretty=oneline
 
 ### REMOVE FILES
 **Remove files all unstaged files from branch **<br>
