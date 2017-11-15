@@ -80,4 +80,4 @@ git log --since="2017-06-12" --pretty=oneline
 `git push heroku-staging feature-branch:master`
 
 **Rake**
-`heroku run rake db:seed --remote heroku-staging`
+`heroku run:detached rake db:seed --remote heroku-staging`
