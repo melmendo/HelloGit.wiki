@@ -19,6 +19,8 @@
 `git commit --amend --reset-author`
 
 ### DIFF
+`git log dev ^master --no-merges` -- show branches in dev but not master <br>
+`git log master ^dev --no-merges` -- show branches in master but not dev<br>
 `git diff --stat upstream/master`<br>
 `git log --oneline --graph`<br>
 **highlight trailing whitespace and such errors**<br>
